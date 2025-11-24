@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiProyectoGit_JSA", "MiProyectoGit_JSA\MiProyectoGit_JSA.csproj", "{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Debug|x64.Build.0 = Debug|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Debug|x86.Build.0 = Debug|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Release|x64.ActiveCfg = Release|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Release|x64.Build.0 = Release|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Release|x86.ActiveCfg = Release|Any CPU
+		{7F2A8205-3F6C-4411-A5FE-C82A1F0CC476}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
