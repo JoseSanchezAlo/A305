@@ -1,12 +1,22 @@
 ﻿public class Matematicas
 {
-
-public static int Fibonacci(int n)
+public static int MaximoComunDivisor(int a, int b)
 
 {
 
-if (n <= 1) return n;
+while (b != 0)
 
-return Fibonacci(n - 1) + Fibonacci(n - 2);
+{
+
+int temp = b;
+
+b = a % b;
+
+a = temp;
+
+}
+
+return a;
+
 }
 }
